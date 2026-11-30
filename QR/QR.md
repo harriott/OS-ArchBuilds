@@ -1431,6 +1431,7 @@ tput setaf 95; tput setaf 95 | cat -v; echo =95
     swapon --show
     systeroid -T > $machLg/systeroid/$(date '+%y%m%d-%H%M').tree
 
+- DMESG(1)
 - `Qt`: `Q qt6`
 - `su` > root pw for `st="$ITAb/ml-$host/systemfilessymlinks/$(date '+%y%m%d-%H%M').txt"; find / -path /home/jo -prune -o -path /mnt -prune -o -path /proc -prune -o -path /run/media -prune -o -type l -ls > $st; chown jo:jo $st`
 

@@ -7,6 +7,7 @@ set -v  # prints each statement here, including comments
 shopt -s expand_aliases; source $AjB/alias_pikaur  # pikn, prs
 
 #=> hw
+pikn batstat-git  # battery status
 pikn xf86-input-wacom
 pikn xorg-xev
 

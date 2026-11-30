@@ -77,12 +77,9 @@ shopt -s expand_aliases; source $AjB/alias_pikaur  # pikn, prs
 # pikn pinfo-git
 
 #=> hw
-# pikn batstat-git  # battery status
-# pikn diskonaut
-# pikn exfatprogs  # exFAT utilities
-# pikn hwinfo
-prs batstat-git diskonaut exfatprogs hwinfo
-exit
+pikn diskonaut
+pikn exfatprogs  # exFAT utilities
+pikn hwinfo
 
 #=> hw - HPEB840G3x
 pikn intel-hybrid-codec-driver-git
@@ -92,8 +89,8 @@ pikn nbfc-linux  # fan control for  HPEB840G3x
 pikn languagetool  # for the GUI
 pikn textidote-bin
 
-# #=> Neovim
-# pikn neovim
+#=> Neovim
+pikn neovim
 
 #=> network
 pikn aria2
@@ -192,7 +189,6 @@ pikn atuin
 pikn blesh-git
 
 #==> flyline
-bash $IrUl/Linux/flycomp-install.sh
 pikn bash-completion
 pikn flyline
 

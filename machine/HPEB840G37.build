@@ -160,17 +160,20 @@ bash $OSAB/bs-2-into_dscp/3-00-keyboard_conf.sh  then  reboot  for Fr keymap in 
 bash $OSAB/bs-2-into_dscp/4-AUR_handlers.sh
 bash $OSAB/bs-2-into_dscp/5-softwares.sh
 ### Plasma extremely slow start
-Plasma Login Manager  gone generic
-  and when I input pw, get held at a dead cursor screen, and after many minutes, get into Plasma
+Plasma Login Manager, when I input pw, gets held at a dead cursor screen, and after many minutes, gets into Plasma
 #### didn't fix
 Ctrl+Alt+F3 > balooctl6 suspend; balooctl6 disable; balooctl6 purge
 mv ~/.config/kwinoutputconfig.json ~/.config/kwinoutputconfig-b.json
 piku
+#### check diagnostic messages
 dmesg | grep -iE "drm|amdgpu|i915|nvidia|nouveau|simpledrm"
+#### didn't fix
 prs pwvucontrol
 prs htmlhint
 prs xterm
 prs xf86-input-wacom
+#### did fix the login speed
+prs batstat-git diskonaut exfatprogs hwinfo
 ### waiting
 browser integration
 klassy-qt5

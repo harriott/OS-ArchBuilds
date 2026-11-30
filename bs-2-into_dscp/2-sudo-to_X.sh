@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# sudo -i bash $OSAB/bs-2-into_X/2-sudo-to_X.sh
+# sudo -i bash $OSAB/bs-2-into_dscp/2-sudo-to_X.sh
 
 if [[ $(id -u) > 0 ]]; then echo "sudo -i bash ...!"; exit; fi
 set -ev  # quits on error, prints each statement here, including comments
