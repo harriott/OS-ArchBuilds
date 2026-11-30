@@ -1,9 +1,11 @@
 #!/bin/bash
 # vim: fdl=1 sw=2:
 
-# Joseph Harriott, Wed 25 Nov 2026
+# Joseph Harriott, Mon 30 Nov 2026
 
-# $AjB/alias_pikaur  sourced by  $AjB/bashrc-console, and various build scripts
+# $AjB/buildy  sourced by  $AjB/bashrc-console, and various build scripts
+
+rpdhE () { read -p "- done, hit Enter"; } # used in my build scripts
 
 #=> pikaur
 alias pikallways='pikaur --noedit --nodiff --keepbuilddeps' # base command

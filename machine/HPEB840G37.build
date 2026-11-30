@@ -179,7 +179,6 @@ prs batstat-git
 bash $OSAB/bs-2-into_dscp/5-softwares.sh
 ### softwares continued
 piku
-
 bash $OSAB/bs-2-into_dscp/5-softwares.sh
 ### waiting
 browser integration

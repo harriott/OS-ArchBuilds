@@ -247,7 +247,7 @@ con () {
 [[ $PATH =~ npm-global ]] || export PATH="$HOME/.npm-global/bin:$PATH"
 
 #=> packages
-source $AjB/alias_pikaur  # pikn, prs
+source $AjB/buildy  # pikn, prs
 
 chAPDs () {
   for pd in ~/.cache/paru/clone ~/.cache/traur/git ~/.local/share/pikaur/aur_repos ~/Arch/AUR ~/Arch/AURdev-clone ~/Arch/AURdev-make; do

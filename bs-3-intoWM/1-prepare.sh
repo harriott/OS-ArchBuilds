@@ -3,7 +3,7 @@
 # $OSAB/bs-3-intoWM/1-prepare.sh
 
 set -v  # prints each statement here, including comments
-shopt -s expand_aliases; source $AjB/alias_pikaur  # pikn, prs
+shopt -s expand_aliases; source $AjB/buildy  # pikn, prs, rpdhE
 
 pikn vorbis-tools  # for  oggenc
 
@@ -32,6 +32,7 @@ pikn foliate
 # for jarun's advcp patch
 gpg --keyserver keys.gnupg.net --recv-keys DF6FD971306037D9
 gpg -k DF6FD971306037D9
+read -p "- done, hit Enter"
 
 #=> file manage 1
 pikn advcpmv  # for nnn -r
@@ -45,14 +46,13 @@ pikn gpick  # for getting onscreen colours
 #=> hw - CUPS services
 pikn cups system-config-printer
 sudo systemctl enable cups.service --now
+rpdhE
 
 #=> hw - graphical card 0
 pikn intel-media-driver  # for  VA-API
 # pikn nvidia  # will need to reboot
 # pikn nvidia-470xx-utils  # bring in  nvidia-470xx-dkms (not apparent from the AUR page)
 # pikn nvidia-settings
-pikn xorg-xrandr  # $OSL/QR
-pikn xorg-xvidtune  # $OSL/QR
 
 #=> hw - graphical card 1
 pikn gpu-viewer  # Alt+F3 > GPU-Viewer
@@ -82,12 +82,13 @@ pikn jdk-openjdk  # (removes  jre-openjdk) required for  :Mason
 # pikn jre-openjdk  # required for  PDFtk
 
 #=> networking
-# bluetooth
+pikn iptraf-ng
+
+#==> bluetooth
 gpasswd -a jo lp
 pikn blueman bluetui bluez-utils
 systemctl enable bluetooth.service --now
-
-pikn iptraf-ng
+rpdhE
 
 #=> PHP - composer
 pikn composer
@@ -102,20 +103,11 @@ pikn transmission-qt
 pikn yt-dlp
 
 #=> WM environment 0
-pikn cbatticon
 pikn conky gperf  # Conky
-pikn dunst  # Dunst
 pikn galculator
 pikn gsimplecal
 pikn keepassxc  # for  copyq
 
 #=> WM environment 1 CopyQ
 pikn copyq
-
-#=> xorg tools
-pikn xdotool
-pikn xorg-xdpyinfo
-pikn xorg-xkill
-pikn xorg-xev
-pikn xorg-xkbprint  # $OSAB/bs-repeatable/grabKeybMaps.sh
 

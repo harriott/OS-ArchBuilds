@@ -6,7 +6,7 @@ if [[ ! $TERM =~ tmux ]]; then echo "Run this from tmux!"; exit; fi
 
 set -v  # prints each statement here, including comments
 # prs  defined in  $AjB/bashrc-console
-shopt -s expand_aliases; source $AjB/alias_pikaur  # pikn, prs
+shopt -s expand_aliases; source $AjB/buildy  # pikn, prs, rpdhE
 
 # #=> $TERM
 # pikn alacritty  # Alacritty
@@ -213,4 +213,5 @@ pikn neomutt  # brings in  notmuch-runtime
 pikn rdrview-git  # extract the main content from a webpage
 pikn speedtest-cli
 sudo systemctl enable systemd-resolved.service --now
+rpdhE
 
