@@ -149,11 +149,9 @@ shopt -s expand_aliases; source $AjB/alias_pikaur  # pikn, prs
 # rustup update
 
 #=> Rust 1 crates
-cargo install didyoumean  # dym
 # cargo install pipecolor  # dalance/pipecolor
 # pikn cargo-cache
 # pikn cloudflare-speed-cli
-# pikn didyoumean  # provides  dym
 pikn dust
 pikn gitui
 pikn igrep
