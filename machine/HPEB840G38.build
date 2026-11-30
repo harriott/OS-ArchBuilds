@@ -374,6 +374,7 @@ hp-toolbox & (= HP Device Manager > HP Envy Inspire 7200 Series) > Printer Contr
 cp /etc/fstab $machLg/etc-fstab/qau
 ## waiting
 fdupes
+switch pipx install'd packages to uv install'd
 system-config-printer
 # fcrontab
   !m(0)

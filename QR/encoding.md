@@ -100,7 +100,10 @@ open Wikipedia page in browser from terminal
 - PYGMENTIZE(1)
 - `pz` (`$ABno/Bash/bashrc-generic`)
 
-## uv - directories
+## uv
+    uv tool install <package>
+
+### directories
     ~/.cache/uv  # dependencies
     ~/.local/bin  # Python & tool executables
     ~/.local/share/uv/python  # Python versions

@@ -2,6 +2,8 @@
 
 # bash $OSAB/bs-2-into_dscp/5-softwares.sh
 
+if [[ ! $TERM =~ tmux ]]; then echo "Run this from tmux!"; exit; fi
+
 set -v  # prints each statement here, including comments
 # prs  defined in  $AjB/bashrc-console
 shopt -s expand_aliases; source $AjB/alias_pikaur  # pikn, prs
@@ -76,79 +78,82 @@ shopt -s expand_aliases; source $AjB/alias_pikaur  # pikn, prs
 # pikn cheat-bin
 # pikn pinfo-git
 
-#=> hw
-pikn diskonaut
-pikn exfatprogs  # exFAT utilities
-pikn hwinfo
+# #=> hw
+# pikn diskonaut
+# pikn exfatprogs  # exFAT utilities
+# pikn hwinfo
 
-#=> hw - HPEB840G3x
-pikn intel-hybrid-codec-driver-git
-pikn nbfc-linux  # fan control for  HPEB840G3x
+# #=> hw - HPEB840G3x
+# pikn intel-hybrid-codec-driver-git
+# pikn nbfc-linux  # fan control for  HPEB840G3x
 
-#=> LanguageTool
-pikn languagetool  # for the GUI
-pikn textidote-bin
+# #=> LanguageTool
+# pikn languagetool  # for the GUI
+# pikn textidote-bin
 
-#=> Neovim
-pikn neovim
+# #=> Neovim
+# pikn neovim
 
-#=> network
-pikn aria2
-pikn bandwhich
-pikn bind-tools  # DNS Lookup utility
-pikn chromium  # Chromium
-pikn msmtp-mta  # brings in  msmtp
-pikn mtr  # network diagnostic tool
-pikn rtorrent
-pikn transmission-cli
+# #=> network
+# pikn aria2
+# pikn bandwhich
+# pikn bind-tools  # DNS Lookup utility
+# pikn chromium  # Chromium
+# pikn msmtp-mta  # brings in  msmtp
+# pikn mtr  # network diagnostic tool
+# pikn rtorrent
+# pikn transmission-cli
 
-#=> network - OpenSSH
-pikn openssh; g="$HOME/sshd_config"; sudo cp /etc/ssh/sshd_config $g; chown jo:jo $g
+# #=> network - OpenSSH
+# pikn openssh; g="$HOME/sshd_config"; sudo cp /etc/ssh/sshd_config $g; chown jo:jo $g
 
-#=> npm 0 configure npm-global
-[ -d ~/.npm-global ] ||  mkdir ~/.npm-global
-npm config set prefix=$HOME/.npm-global
+# #=> npm 0 configure npm-global
+# [ -d ~/.npm-global ] ||  mkdir ~/.npm-global
+# npm config set prefix=$HOME/.npm-global
 
-#=> npm 1 packages
-npm i -g carbonyl
-npm i -g cowsay
-npm i -g cspell
-npm i -g htmlhint
-npm i -g js-beautify
-npm i -g mapscii  # world map in terminal
-npm i -g wikit  # open Wikipedia page in browser from terminal
+# #=> npm 1 packages
+# npm i -g carbonyl
+# npm i -g cowsay
+# npm i -g cspell
+# npm i -g htmlhint
+# npm i -g js-beautify
+# npm i -g mapscii  # world map in terminal
+# npm i -g wikit  # open Wikipedia page in browser from terminal
 
-#=> packages
-pikn downgrade  # Arch packages
+# #=> packages
+# pikn downgrade  # Arch packages
 
-#==> devtools
-# mkdir /mnt/SD480GSSDPlus/chroot
-pikn devtools  # for package managers
-pikn rebuild-detector  # for packages that might need rebuilding
+# #==> devtools
+# # mkdir /mnt/SD480GSSDPlus/chroot
+# pikn devtools  # for package managers
+# pikn rebuild-detector  # for packages that might need rebuilding
 
-#=> Perl modules
-pikn perl-clone-pp  # for  perl-data-printer
-pikn perl-data-printer  # provides  Data::Printer
+# #=> Perl modules
+# pikn perl-clone-pp  # for  perl-data-printer
+# pikn perl-data-printer  # provides  Data::Printer
 
-#=> Python - modules
-pipx install gdown
-pipx install proselint
-pipx install radio-active
-pipx install terminal-colors
-pipx install yaml2toml
+# #=> Python - projects
+# pikn python-virtualenvwrapper
 
-#=> Python - projects
-pikn python-virtualenvwrapper
-pikn uv
+# #==> uv
+# pikn uv
 
-#=> Rust 0 update
-rustup update
+# #===> modules
+# uv tool install gdown
+# uv tool install proselint
+# uv tool install radio-active
+# uv tool install terminal-colors
+# uv tool install yaml2toml
+
+# #=> Rust 0 update
+# rustup update
 
 #=> Rust 1 crates
-cargo install pipecolor  # dalance/pipecolor
-pikn cargo-cache
-pikn cloudflare-speed-cli
-pikn didyoumean  # provides  dym
+cargo install didyoumean  # dym
+# cargo install pipecolor  # dalance/pipecolor
+# pikn cargo-cache
+# pikn cloudflare-speed-cli
+# pikn didyoumean  # provides  dym
 pikn dust
 pikn gitui
 pikn igrep

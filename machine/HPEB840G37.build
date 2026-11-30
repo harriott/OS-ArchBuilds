@@ -10,6 +10,7 @@ HP EliteBook 840 G3 barcoded PC117862 (labelled BC PNB 17 by last owner) = HPEB8
 # build
 pikn, prs  defined in  $AjB/bashrc-console
 ## parallel - KDE
+Konsole > Configurer > Général > Enlever la barre de titre et les bordures
 right-click on Panel > Afficher la configuration du panneau >
   Largeur > Ajuster au contenu
   Opacité > Translucide  doesn't seem to do anything in Breeze
@@ -173,7 +174,13 @@ prs htmlhint
 prs xterm
 prs xf86-input-wacom
 #### did fix the login speed
-prs batstat-git diskonaut exfatprogs hwinfo
+prs batstat-git
+### softwares continued
+bash $OSAB/bs-2-into_dscp/5-softwares.sh
+### softwares continued
+piku
+
+bash $OSAB/bs-2-into_dscp/5-softwares.sh
 ### waiting
 browser integration
 klassy-qt5
@@ -191,6 +198,7 @@ plasma6-applets-panon
 plasma6-applets-qalculate
 plasma6-applets-thermal-monitor-git
 plasma6-applets-wunderground
+switch pipx install'd packages to uv install'd
 vim-deus
 # physical configuration
 1366x768 screen
