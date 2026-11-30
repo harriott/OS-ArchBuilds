@@ -48,7 +48,6 @@ shopt -s expand_aliases; source $AjB/alias_pikaur  # pikn, prs
 # #=> file contents
 # pikn ansifilter
 # pikn dos2unix
-# pikn htmlhint  # HTMLHint
 # pikn joe
 # pikn sd  # chmln.sd
 # pikn tspreed  # words of a text at preferred speed
@@ -77,16 +76,13 @@ shopt -s expand_aliases; source $AjB/alias_pikaur  # pikn, prs
 # pikn cheat-bin
 # pikn pinfo-git
 
-# #=> hw
+#=> hw
 # pikn batstat-git  # battery status
 # pikn diskonaut
 # pikn exfatprogs  # exFAT utilities
 # pikn hwinfo
-
-#=> fixes
-prs htmlhint
-npm i -g htmlhint
-prs xf86-input-wacom
+prs batstat-git diskonaut exfatprogs hwinfo
+exit
 
 #=> hw - HPEB840G3x
 pikn intel-hybrid-codec-driver-git

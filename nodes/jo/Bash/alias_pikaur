@@ -6,7 +6,6 @@
 # $AjB/alias_pikaur  sourced by  $AjB/bashrc-console, and various build scripts
 
 #=> pikaur
-# alias pikn='pikaur -S --needed --noedit --nodiff --keepbuilddeps'
 alias pikallways='pikaur --noedit --nodiff --keepbuilddeps' # base command
   alias pikn='pikallways --needed -S'
   alias piku='pikallways -Syu'

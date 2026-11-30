@@ -6,5 +6,5 @@
 
 source ~/.bp_everywhere  # $AjB/profile
 
-[[ $(sudo fgconsole) == 2 ]] && echo -e 'you might want to \e[1m\e[95m sudo systemctl enable plasmalogin.service \e[0m & then reboot'
+[[ $(doas fgconsole) == 2 ]] && echo -e 'you might want to \e[1m\e[95m sudo systemctl enable plasmalogin.service \e[0m & then reboot'
 

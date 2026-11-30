@@ -1343,42 +1343,46 @@ PACTREE(8)
 
 # pass
 ```bash
-pass edit gmail-neomutt
 pass cz
 pass zou
 ```
 
-    b ~/.password-store/.gpg-id
-    r ~/.password-store
-
-PASS(1)
-
-## Gmail API expiry
-```bash
-date -d @$(pass cz/GmailAPI/token-expire)
-pass cz/GmailAPI/token-expire
-```
+- `pass init jharr@ftml.net`, then can `b ~/.password-store/.gpg-id`
+- PASS(1)
 
 # PGP
     :Man sq
     :Man sq-network
 
 ## GnuPG
-    $ITcore; rg 13F327EF
-    :Man gpg
-    gpg --export-ownertrust > $machLg/jo/gnupg-trustdb.txt
-    gpg -k > $machLg/jo/GnuPGkeys/$(date +%y%m%d-%H%M).gpgk  # $vfv/syntax/gpgk.vim
-    im gpg
+    gpg --show-keys --with-colons <key>
     r ~/.gnupg
+    ~/.gnupg/trustdb.gpg
 
-- GPG(1)
-- GPGV(1)
+GPGV(1)
 
-### pubring.db
-    sqlite3 ~/.gnupg/public-keys.d/pubring.db .dump > $machLg/jo/gnupg-pkd-pubring.sql
-        $coAr/ml-HPEB840G38/jo/gnupg-pkd-pubring.sql
+### GPG(1)
+    :Man gpg
+    im gpg
 
-### show keys
+### logs from my machines
+    $coAr/ml-sbMb/jo/GnuPG/
+    $coAr/ml-HPEB840G38/jo/GnuPG/
+
+    gpg -k > $machLg/jo/GnuPG/$(date +%y%m%d-%H%M).gpgk  # $vfv/syntax/gpgk.vim
+
+#### pubring.db
+    sqlite3 ~/.gnupg/public-keys.d/pubring.db .dump > $machLg/jo/GnuPG/pubring-pkd.sql
+
+#### trust databases
+    $coAr/jo/gnupg-trustdb-n4e.txt
+    gpg --export-ownertrust > $machLg/jo/gnupg-trustdb.txt
+
+### options I/O
+- `-a` (= `--armor`) create ASCII armored output
+- `-o <file>` (= `--output <file>`)
+
+### show my keys
 0. `xcgpgk() { xcol 049956B6 13F327EF 37D9 54449A5C 76A5EF9054449A5C Brady expire hplip jharr pierre sprbMb trohib; }` # don't all get detected
 1. all keys `gpg -k | xcgpgk`
 1. secret keys `gpg -K | xcgpgk`
@@ -1699,11 +1703,11 @@ to get `org.freedesktop.Notifications` back, `pkill xfce4-notifyd`
 
 # terminal
     /etc/grc.conf
+    doas fgconsole  # reports tty number
     neofetch
     o $PAGER
     o $TERM
     o $TERM_PROGRAM
-    sudo fgconsole  # reports tty number
     watch -n1 "date '+%D%n%T' | figlet -k"
 
 ## Alacritty
