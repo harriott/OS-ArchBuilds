@@ -9,29 +9,26 @@ shopt -s expand_aliases; source $AjB/buildy  # pikn, prs, rpdhE
 read -p 'Have you run  piku?'
 set -v  # prints each statement here, including comments
 
-#=> $TERM - WezTerm
-# pikn wezterm
-pikn wezterm-git  # takes a long, long time
+# #=> $TERM - WezTerm
+# # pikn wezterm
+# pikn wezterm-git  # takes a long, long time
 
-#=> audio
-    pikn alsa-utils  # AlsaUtils
-    pikn mediainfo
+# #=> audio
+# pikn blanket  # Blanket
+# pikn mousai  # similar to Shazam
+# pikn mpdris2  # for MPD
+# pikn quodlibet  # Quod Libet
+# pikn simple-wireplumber-gui
+# pikn sox
+# pikn ymuse  # for MPD, takes ages to compile
 
-pikn blanket  # Blanket
-pikn mousai  # similar to Shazam
-pikn mpdris2  # for MPD
-pikn quodlibet  # Quod Libet
-pikn simple-wireplumber-gui
-pikn sox
-pikn ymuse  # for MPD, takes ages to compile
-
-#==> mpv
-pikn mpv
-s="$HOME/.config/mpv/scripts"; [ -d $s ] || mkdir -p $s
+# #==> mpv
+# pikn mpv
+# s="$HOME/.config/mpv/scripts"; [ -d $s ] || mkdir -p $s
 
 #=> AV
 pikn obs-studio  # OBS Studio
-pikn libopenshot libopenshot-audio libopenshot-audio-docs openshot  # OpenShot
+pikn libopenshot libopenshot-audio libopenshot-audio-docs openshot-git  # OpenShot
 pikn playerctl  # $OSL/QR/QR.md
 pikn vlc vlc-gui-ncurses vlc-plugin-ffmpeg
 

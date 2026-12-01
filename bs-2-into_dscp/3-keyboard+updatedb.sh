@@ -22,5 +22,5 @@
 
 #=> updatedb.conf
 sudo cp $ABnm/etc/updatedb.conf /etc/updatedb.conf
-updatedb
+doas updatedb
 

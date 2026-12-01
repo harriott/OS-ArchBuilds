@@ -186,7 +186,6 @@ bash bs-3-intoWM/1-prepare.sh
 Plasma Login Manager back to black, somehow
 bash $ABno-set/jo-1-X11.sh  to clear symlinks
 Plasma Login Manager back to blurry flower scene
-
 bash bs-2-into_dscp/3-keyboard+updatedb.sh
 bash bs-4-whenWM/softwares.sh
 ### waiting
