@@ -36,31 +36,32 @@ set -v  # prints each statement here, including comments
 # # prs libopenshot-audio libopenshot-audio-docs
 # pikn libopenshot-git libopenshot-audio-git libopenshot-audio-docs openshot-git
 
-#=> coding
-pikn gopls  # Go language server
-pikn jq
-pikn tree-sitter-cli
-pikn yamllint
-pikn yj-git  # convert between HCL, JSON, TOML, YAML
+# #=> coding
+# pikn gopls  # Go language server
+# pikn jq
+# pikn tree-sitter-cli
+# pikn yamllint
+# pikn yj-git  # convert between HCL, JSON, TOML, YAML
 
-#==> Perl module File::Slurp
-pikn perl-file-slurp  # $misc/CP/workHours/makeDats.pl
+# #==> Perl module File::Slurp
+# pikn perl-file-slurp  # $misc/CP/workHours/makeDats.pl
 
-#==> Perl module JSON
-pikn perl-json  # $misc/CP/PerlTools/FM-json-md.pl
+# #==> Perl module JSON
+# pikn perl-json  # $misc/CP/PerlTools/FM-json-md.pl
 
-#==> Perl module Regexp::Common
-pikn perl-regexp-common  # $CPenc/dpl/Perl/numbers_or_not.pl
+# #==> Perl module Regexp::Common
+# pikn perl-regexp-common  # $CPenc/dpl/Perl/numbers_or_not.pl
 
-#==> Perl modules JSON::Parse, JSON::Tokenize, JSON::Whitespace
-pikn perl-json-parse  # $misc/CP/PerlTools/FM-json-md.pl
+# #==> Perl modules JSON::Parse, JSON::Tokenize, JSON::Whitespace
+# pikn perl-json-parse  # $misc/CP/PerlTools/FM-json-md.pl
 
 #=> documenting
 pikn odt2txt
 pikn zim-tools  # Kiwix
 
 #==> LibreOffice Fresh install
-pikn libreoffice-fresh-en-gb
+# pikn libreoffice-fresh-en-gb
+pikn libreoffice-fresh-fr
 libreoffice &
 read -p '- first-run of LibreOffice - close it'
 
