@@ -28,9 +28,12 @@ set -v  # prints each statement here, including comments
 
 #=> AV
 pikn obs-studio  # OBS Studio
-pikn libopenshot libopenshot-audio libopenshot-audio-docs openshot-git  # OpenShot
 pikn playerctl  # $OSL/QR/QR.md
 pikn vlc vlc-gui-ncurses vlc-plugin-ffmpeg
+
+#==> OpenShot
+# pikn libopenshot libopenshot-audio libopenshot-audio-docs openshot
+pikn libopenshot libopenshot-audio-git libopenshot-audio-docs openshot-git
 
 #=> coding
 pikn gopls  # Go language server
