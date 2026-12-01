@@ -26,15 +26,15 @@ set -v  # prints each statement here, including comments
 # pikn mpv
 # s="$HOME/.config/mpv/scripts"; [ -d $s ] || mkdir -p $s
 
-#=> AV
-pikn obs-studio  # OBS Studio
-pikn playerctl  # $OSL/QR/QR.md
-pikn vlc vlc-gui-ncurses vlc-plugin-ffmpeg
+# #=> AV
+# pikn obs-studio  # OBS Studio
+# pikn playerctl  # $OSL/QR/QR.md
+# pikn vlc vlc-gui-ncurses vlc-plugin-ffmpeg
 
-#==> OpenShot
-# pikn libopenshot libopenshot-audio libopenshot-audio-docs openshot
-prs libopenshot-audio libopenshot-audio-docs
-pikn libopenshot-git libopenshot-audio-git libopenshot-audio-docs openshot-git
+# #==> OpenShot
+# # pikn libopenshot libopenshot-audio libopenshot-audio-docs openshot
+# # prs libopenshot-audio libopenshot-audio-docs
+# pikn libopenshot-git libopenshot-audio-git libopenshot-audio-docs openshot-git
 
 #=> coding
 pikn gopls  # Go language server
