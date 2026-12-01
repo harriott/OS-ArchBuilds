@@ -33,6 +33,7 @@ pikn vlc vlc-gui-ncurses vlc-plugin-ffmpeg
 
 #==> OpenShot
 # pikn libopenshot libopenshot-audio libopenshot-audio-docs openshot
+prs libopenshot-audio libopenshot-audio-docs
 pikn libopenshot-git libopenshot-audio-git libopenshot-audio-docs openshot-git
 
 #=> coding
