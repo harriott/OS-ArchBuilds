@@ -181,10 +181,12 @@ bash $OSAB/bs-2-into_dscp/5-softwares.sh
 ### softwares continued
 piku
 bash $OSAB/bs-2-into_dscp/5-softwares.sh
-### remove X11 symlinks
+### softwares continued
+bash bs-3-intoWM/1-prepare.sh
 Plasma Login Manager back to black, somehow
-
-bash $ABno-set/jo-1-X11.sh
+bash $ABno-set/jo-1-X11.sh  to clear symlinks
+Plasma Login Manager back to blue scene
+bash bs-4-whenWM/softwares.sh
 ### waiting
 browser integration
 klassy-qt5

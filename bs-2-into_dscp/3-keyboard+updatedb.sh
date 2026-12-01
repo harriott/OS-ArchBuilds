@@ -1,7 +1,7 @@
 #!/bin/bash
 # vim: fdl=1:
 
-# $OSAB/bs-2-into_dscp/4-00-keyboard_conf.sh
+# $OSAB/bs-2-into_dscp/3-keyboard+updatedb.sh
 
 #=> generate 00-keyboard.conf
 # XKEYBOARD-CONFIG(7)
@@ -19,4 +19,8 @@ cp /etc/X11/xorg.conf.d/00-keyboard.conf ~/00-keyboard.conf
 cat ~/00-keyboard.conf  # move later to  $machLg/etc/00-keyboard.conf
 
 echo 're-login to Plasma for Fr keymap, reboot for Fr in Plasma Login Manager'
+
+#=> updatedb.conf
+sudo cp $ABnm/etc/updatedb.conf /etc/updatedb.conf
+updatedb
 

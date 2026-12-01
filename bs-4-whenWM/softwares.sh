@@ -5,17 +5,18 @@
 # bash $OSAB/bs-4-whenWM/softwares.sh
 
 if [[ ! $TERM =~ tmux ]]; then echo "Run this from tmux!"; exit; fi
-
-set -v  # prints each statement here, including comments
 shopt -s expand_aliases; source $AjB/buildy  # pikn, prs, rpdhE
-
 read -p 'Have you run  piku?'
+set -v  # prints each statement here, including comments
 
 #=> $TERM - WezTerm
 # pikn wezterm
 pikn wezterm-git  # takes a long, long time
 
 #=> audio
+    pikn alsa-utils  # AlsaUtils
+    pikn mediainfo
+
 pikn blanket  # Blanket
 pikn mousai  # similar to Shazam
 pikn mpdris2  # for MPD

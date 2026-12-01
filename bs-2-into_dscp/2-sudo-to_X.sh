@@ -30,11 +30,7 @@ pacman -S xorg-xinput  # for changing libinput (touchpad) settings at runtime
 pacman -S xorg-appres
 pacman -S xorg-xman
 
-#=> 2 prepare for X 2 AV 0
-pacman -S alsa-utils  # AlsaUtils
-pacman -S mediainfo
-
-#==> PipeWire
+#=> 2 prepare for X 2 AV 0 PipeWire
 pacman -S pipewire-alsa pipewire-audio pipewire-jack pipewire-pulse wiremix
 # - brings in  wireplumber
 
@@ -50,10 +46,6 @@ pacman -S xorg-xbacklight
 #=> 2 prepare for X 2 login.conf
 sed -i 's/^#HandleLidSwitchExternalPower=suspend/HandleLidSwitchExternalPower=ignore/' /etc/systemd/logind.conf
 # - allows programs to continue running when lid is closed while laptop is charging
-
-#=> 2 prepare for X 2 updatedb.conf
-sudo cp $ABnm/etc/updatedb.conf /etc/updatedb.conf
-updatedb
 
 #=> 2 prepare for X 2 xorg.conf.d
 xcd="/etc/X11/xorg.conf.d"

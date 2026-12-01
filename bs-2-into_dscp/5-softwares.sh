@@ -14,23 +14,25 @@ shopt -s expand_aliases; source $AjB/buildy  # pikn, prs, rpdhE
 # pikn tmux-fingers
 # pikn xterm
 
-# #=> audio
-# pikn espeak-ng
-# pikn spectroterm
-# pikn pwvucontrol  # takes ages, for  PulseAudio  volume icon
+#=> audio
+pikn alsa-utils  # AlsaUtils
+pikn espeak-ng
+pikn mediainfo
+pikn spectroterm
+pikn pwvucontrol  # takes ages, for  PulseAudio  volume icon
 
-# #==> Cmus
-# [ -d ~/.config/cmus ] || mkdir ~/.config/cmus
-# pikn cmus
-# # pikn cmus-git
+#==> Cmus
+[ -d ~/.config/cmus ] || mkdir ~/.config/cmus
+pikn cmus
+# pikn cmus-git
 
-# #==> MPD
-# pikn mpd
-# [ -d ~/.mpd/playlists ] || mkdir -p ~/.mpd/playlists
-# [ -d ~/music ] || mkdir -p ~/music
+#==> MPD
+pikn mpd
+[ -d ~/.mpd/playlists ] || mkdir -p ~/.mpd/playlists
+[ -d ~/music ] || mkdir -p ~/music
 
-# #==> MPD - vimpc-git
-# pikn vimpc-git
+#==> MPD - vimpc-git
+pikn vimpc-git
 
 # #=> code-minimap-bin
 # # /usr/share/bash-completion/completions/code-minimap.bash  for  minimap.vim
