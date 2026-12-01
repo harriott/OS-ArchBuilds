@@ -6,7 +6,7 @@
 
 if [[ ! $TERM =~ tmux ]]; then echo "Run this from tmux!"; exit; fi
 shopt -s expand_aliases; source $AjB/buildy  # pikn, prs, rpdhE
-read -p 'Have you run  piku?'
+read -p 'Have you run  piku? '
 set -v  # prints each statement here, including comments
 
 # #=> $TERM - WezTerm
@@ -33,7 +33,7 @@ pikn vlc vlc-gui-ncurses vlc-plugin-ffmpeg
 
 #==> OpenShot
 # pikn libopenshot libopenshot-audio libopenshot-audio-docs openshot
-pikn libopenshot libopenshot-audio-git libopenshot-audio-docs openshot-git
+pikn libopenshot-git libopenshot-audio-git libopenshot-audio-docs openshot-git
 
 #=> coding
 pikn gopls  # Go language server
