@@ -11,7 +11,6 @@ source nodes/Bash/export-Arch
     # = $ABno/Bash/export-Arch, defines  $OSAB  and some dependents
     source $ABno-set/cli.sh
     source $ABno-set/jo-0-Bash.sh
-    source $ABno-set/jo-1-X.sh
 
 #=> for broot
 broot -- install

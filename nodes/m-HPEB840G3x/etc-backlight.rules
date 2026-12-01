@@ -2,6 +2,7 @@
 # vim: set ft=udevrules:
 
 # $ABno/m-HPEB840G3x/etc-backlight.rules
+# - permiting user in video group to change brightness
 
 # udevadm test /etc/udev/rules.d/90-backlight.rules
 

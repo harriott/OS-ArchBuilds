@@ -4,19 +4,12 @@
 
 # bash $OSAB/bs-4-whenWM/softwares.sh
 
-if [ $TERM != 'screen-256color' ]; then echo 'run this from tmux'; exit; fi
+if [[ ! $TERM =~ tmux ]]; then echo "Run this from tmux!"; exit; fi
 
-set -ev  # quits on error, prints each statement here, including comments
+set -v  # prints each statement here, including comments
 shopt -s expand_aliases; source $AjB/buildy  # pikn, prs, rpdhE
 
-read -p 'Have you run  pikaur -Syu  ?'
-
-# #=> $TERM - rxvt-unicode - urxvt-perls
-# pikn urxvt-perls  # provides keyboard-select and brings in  rxvt-unicode
-# # prs urxvt-perls rxvt-unicode  # in that order
-
-#=> $TERM - rxvt-unicode-truecolor-wide-glyphs
-pikn rxvt-unicode-truecolor-wide-glyphs
+read -p 'Have you run  piku?'
 
 #=> $TERM - WezTerm
 # pikn wezterm
@@ -38,7 +31,7 @@ s="$HOME/.config/mpv/scripts"; [ -d $s ] || mkdir -p $s
 #=> AV
 pikn obs-studio  # OBS Studio
 pikn libopenshot libopenshot-audio libopenshot-audio-docs openshot  # OpenShot
-pikn playerctl  # $OSL/QR
+pikn playerctl  # $OSL/QR/QR.md
 pikn vlc vlc-gui-ncurses vlc-plugin-ffmpeg
 
 #=> coding
@@ -60,18 +53,9 @@ pikn perl-regexp-common  # $CPenc/dpl/Perl/numbers_or_not.pl
 #==> Perl modules JSON::Parse, JSON::Tokenize, JSON::Whitespace
 pikn perl-json-parse  # $misc/CP/PerlTools/FM-json-md.pl
 
-#=> de - fcitx5-configtool
-# for  Input Method  tray icon
-pikn fcitx5-configtool
-read -p '- now Alt+F3 > Fcitx 5 Configuration > Addon > Clipboard  off'
-
-#=> de - NetworkManager - network-manager-applet
-pikn network-manager-applet  # tray icon
-
 #=> documenting
-pikn docling  # brings in a shitload of dependencies!
 pikn odt2txt
-pikn zim-tools
+pikn zim-tools  # Kiwix
 
 #==> LibreOffice Fresh install
 pikn libreoffice-fresh-en-gb
@@ -105,37 +89,18 @@ pikn mcat-bin
 pikn peazip
 pikn vimiv  # Vimiv
 
-#==> PCManFM
-pikn pcmanfm
-pcmanfm &
-# Edit > Preferences >
-#  General > Confirm before moving files into "trash can"   off-ticked
-#  Volume Management > Show available options  off-ticked
-#  Advanced > Terminal > urxvt
-read -p ' - settings done?'
-
-#=> fonts
-pikn font-manager
-pikn xorg-xfd
-
 #=> hw
 pikn asunder  # graphical Audio CD ripper, takes ages
-pikn gnome-disk-utility  # (for Menu > Accessories > Disks)
-pikn localsend  # takes ages
 pikn cpu-x
 
 #==> cameras
 pikn cameractrls
 pikn guvcview  # (GTK+ UVC Viewer) webcam application (V4L2 camera devices)
 
-#===> gPhoto (digital cameras)
-pikn gphoto2  # brings in  libgphoto2
-pikn gvfs-gphoto2  # for GNOME Files integration
-
 #==> for paper
 pikn brother-mfc-j5340dw
-pikn epson-inkjet-printer-escpr2  # Epson Expression XP-2150
-pikn iscan  # epkowa SANE backend
+# pikn epson-inkjet-printer-escpr2  # Epson Expression XP-2150
+# pikn iscan  # epkowa SANE backend
 pikn sane  # SANE
 
 #===> hplip
@@ -148,12 +113,6 @@ gpg --keyserver hkps://keyserver.ubuntu.com --recv-keys 82FFA7C6AA7411D934BDE173
 
 #====> hplip-plugin 1 install
 pikn hplip-plugin
-
-#==> laptop - acpilight - configure
-sudo gpasswd -a jo video  # groups jo
-sudo cp $ABno/m-HPEB840G3x/etc-backlight.rules /etc/udev/rules.d/backlight.rules
-#  pb /etc/udev/rules.d/backlight.rules
-# after a reboot can  xbacklight -inc 12
 
 #=> imagey
 pikn feh
@@ -174,11 +133,6 @@ pikn sxiv
 pikn xnviewmp  # XnView MP
 pikn zbar  # ZBar
 
-#==> GPicView
-pikn gpicview  # GPicView
-gpicview &
-read -p "Préférences > Couleurs d'arrière-plan > Normal > presque noir"
-
 #==> nomacs
 pikn nomacs
 nomacs &
@@ -186,10 +140,6 @@ read -p 'Ctr+Shift+p > English > Close  then  Close on ESC'
 
 #==> Perl module Image::ExifTool
 pikn perl-image-exiftool  # $onGH/jpgorhor/jpgorhor.pl
-
-#==> qrtool
-# (rustup update)
-pikn qrtool  # for QR code
 
 #=> Java
 pikn java-commons-lang  # (for pdftk's functions)
@@ -202,6 +152,7 @@ rustup update
 
 #=> Rust 1 crates
 pikn clang; cargo install --git https://github.com/itsjunetime/tdf.git  # takes ages
+pikn qrtool  # for QR code
 
 #=> serve
 pikn hugo  # Hugo
@@ -218,10 +169,8 @@ sudo usermod -aG http jo
 #=> softwares
 pikn asciinema
 pikn asciinema-agg  # takes ages
-pikn debian-archive-keyring
 pikn flatpak xdg-desktop-portal-xapp
 pikn gucharmap
-pikn handlr-regex
 pikn pacfinder
 pikn pscircle
 pikn qalculate-gtk
@@ -253,17 +202,10 @@ pikn zoom
 #==> Dropbox 0 install
 # (once  Dropbox public key)
 pikn dropbox
-pikn thunar-dropbox  # menu appears in  Thunar  after q reboot
 
 #==> Dropbox 1 prevent automatic updates
 # allowing Arch installation to work
 install -dm0 ~/.dropbox-dist  # s ~/.dropbox-dist
-
-#==> NetworkManager dispatcher
-sudo systemctl enable NetworkManager-dispatcher --now
-sudo cp $ABno/etc/NMdispatcher-ntpd.sh /etc/NetworkManager/dispatcher.d/ntpd.sh
-sudo chmod 755 /etc/NetworkManager/dispatcher.d/ntpd.sh
-# vifm /etc/NetworkManager/dispatcher.d /usr/lib/NetworkManager/dispatcher.d
 
 #==> Rclone
 pikn rclone

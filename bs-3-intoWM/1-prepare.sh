@@ -5,7 +5,7 @@
 set -v  # prints each statement here, including comments
 shopt -s expand_aliases; source $AjB/buildy  # pikn, prs, rpdhE
 
-pikn vorbis-tools  # for  oggenc
+if [[ ! $TERM =~ tmux ]]; then echo "Run this from tmux!"; exit; fi
 
 #=> Bluefish
 pikn bluefish
@@ -17,6 +17,7 @@ pikn texlab  # for  ALE
 
 pikn pandoc-cli  # Pandoc
 [ -d ~/.pandoc/defaults ] || mkdir -p ~/.pandoc/defaults
+rpdhE
 
 #=> ebook - Calibre 0
 pikn onnxruntime-cpu
@@ -87,8 +88,11 @@ pikn iptraf-ng
 #==> bluetooth
 gpasswd -a jo lp
 pikn blueman bluetui bluez-utils
-systemctl enable bluetooth.service --now
+sudo systemctl enable bluetooth.service --now
 rpdhE
+
+#=> Ogg Vorbis
+pikn vorbis-tools  # for  oggenc
 
 #=> PHP - composer
 pikn composer

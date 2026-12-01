@@ -142,7 +142,7 @@ $coAr/build/bs-networking/nmcli-Jo-MotoG86.sh
 $user_jo  on in  $ABno/m-HPEB840G37/Bash_start, reboot
 ### cli environment: 4-config.sh
 cd ~/onGH/OS-ArchBuilds
-bash bs-1-into_jo/4-config.sh  # $OSAB/bs-1-into_jo/4-config.sh
+bash bs-1-into_jo/4-config.sh (= $OSAB/bs-1-into_jo/4-config.sh)
 #### remove surplus  source ...broot/launcher...
 cd nodes; rm jo/Bash/bash_profile m-HPEB840G3x/jo/bashrc; git pull
 ### cli environment: root stuff
@@ -161,7 +161,8 @@ bash $OSAB/bs-2-into_dscp/3-00-keyboard_conf.sh  then  reboot  for Fr keymap in 
 bash $OSAB/bs-2-into_dscp/4-AUR_handlers.sh
 bash $OSAB/bs-2-into_dscp/5-softwares.sh
 ### Plasma extremely slow start
-Plasma Login Manager, when I input pw, gets held at a dead cursor screen, and after many minutes, gets into Plasma
+Plasma Login Manager went generic,
+  and, when I input pw, gets held at a dead cursor screen, and after many minutes, gets into Plasma
 #### didn't fix
 Ctrl+Alt+F3 > balooctl6 suspend; balooctl6 disable; balooctl6 purge
 mv ~/.config/kwinoutputconfig.json ~/.config/kwinoutputconfig-b.json
@@ -180,6 +181,10 @@ bash $OSAB/bs-2-into_dscp/5-softwares.sh
 ### softwares continued
 piku
 bash $OSAB/bs-2-into_dscp/5-softwares.sh
+### remove X11 symlinks
+Plasma Login Manager back to black, somehow
+
+bash $ABno-set/jo-1-X11.sh
 ### waiting
 browser integration
 klassy-qt5

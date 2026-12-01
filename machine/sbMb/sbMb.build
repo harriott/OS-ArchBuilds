@@ -30,21 +30,21 @@ Terminal > Edit > Preferences > Appearance > Font > 8
 ### Keyboard
 Behaviour > General > Restore numlock state on startup
 #### Application Shortcuts
-alacritty            > Super+A
-cmus-remote -u       > Super+C
-google-chrome-stable > Super+G
-exfalso              > Super+F
-firefox              > Super+X
-gvim                 > Super+V
-keepassxc            > Super+K
-kitty                > Super+i
-music_rotate         > Super+M
-notifications_kill   > Super+D
-sxk                  > Super+S (= win+s) because s is same place in gb/fr
-thunderbird_safely   > Super+T (= win+t)
-neovide              > Super+N
-wezterm              > Super+W
-ymuse                > Super+W
+alacritty                   > Super+A
+google-chrome-stable        > Super+G
+exfalso                     > Super+F
+firefox                     > Super+X
+gvim                        > Super+V
+keepassxc                   > Super+K
+kitty                       > Super+i
+music_rotate                > Super+M
+notifications_kill          > Super+D
+playerctl -p mpd play-pause > Super+C (previously  cmus-remote -u)
+sxk                         > Super+S (= win+s) because s is same place in gb/fr
+thunderbird_safely          > Super+T (= win+t)
+neovide                     > Super+N
+wezterm                     > Super+W
+ymuse                       > Super+y
 ### Panel Preferences > Panel 1 > Items
 #### Add'd
 Action Buttons
@@ -4733,6 +4733,11 @@ cd $Enc/Secure1/GnuPG/13F327EF
   gpg -ao sbMb-qbt-public.asc --export jharr
   gpg -ao sbMb-qbt-private.asc --export-secret-keys jharr
 gpg --send-keys 13F327EF  got "gpg: envoi de la clef 842A4DEE13F327EF à hkps://keyserver.ubuntu.com"
+## HP Envy Inspire 7220e  at  10.29.25.239  from  oppo a76
+fixed in  $Imagey/Scan.sh
+hp-setup -r > Select > Remove
+hp-setup 10.29.25.239 > Next > Add Printer
+hp-toolbox & (= HP Device Manager > HP Envy Inspire 7200 Series) > Printer Control > Set as Default
 ## waiting
 $AjB/profile-X
 gokcehan's lf
