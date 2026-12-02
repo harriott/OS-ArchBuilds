@@ -186,15 +186,15 @@ set -v  # prints each statement here, including comments
 # sudo sed -i '/^\[m/{n;s/#I/I/}' /etc/pacman.conf
 # rpdhE
 
-#=> text wrangling
-pikn featherpad  # FeatherPad
+# #=> text wrangling
+# pikn featherpad  # FeatherPad
 
-#==> Vim 0
-pikn neovide python-flake8 python-pynvim
+# #==> Vim 0
+# pikn neovide python-flake8 python-pynvim
 
-#==> Vim 1 ShellCheck
-# (after  pandoc, for bash linting in xVim)
-pikn shellcheck  # brings in Haskell
+# #==> Vim 1 ShellCheck
+# # (after  pandoc, for bash linting in xVim)
+# pikn shellcheck  # brings in Haskell
 
 #=> WAN
 pikn falkon firefox

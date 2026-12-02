@@ -147,8 +147,8 @@ $OSAB/bs-1-into_jo/6-sudo-configure_freshclam.sh
 sudo pacman -Syu
 pacman -S hyperfine
 $OSAB/bs-2-into_X/1-sudo-autoLoginTTY.sh
-## repartition MZNLN128
-lsblk  shows  Samsung MZNLN128  is  /dev/sda
+## repartition BX500
+(lsblk  shows  Samsung MZNLN128  is  /dev/sdb)
   gdisk /dev/sda > o (create a new empty GUID partition table GPT & new protective MBR) > o
     n > accepted defaults of 1, 2048-976773134, 8300
     w > o
@@ -372,6 +372,10 @@ hp-setup 10.211.72.239 > Next > Add Printer
 hp-toolbox & (= HP Device Manager > HP Envy Inspire 7200 Series) > Printer Control > Set as Default
 ## secure \boot
 cp /etc/fstab $machLg/etc-fstab/qau
+## relabel BX500
+doas hdparm -I /dev/sda  reports  ... CT500BX500SSD1 ...
+
+sudo exfatlabel /dev/sda1 BX500
 ## waiting
 fdupes
 prs didyoumean
