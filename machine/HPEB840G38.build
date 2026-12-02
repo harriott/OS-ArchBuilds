@@ -2,7 +2,7 @@
 $ABm/HPEB840G38.build
 
 $Drpbx/devLSh/HPEB840G38/
-
+$machLg = $coAr/ml-HPEB840G38
 HP EliteBook 840 G3 barcoded PC117860 (labelled BC PNB 18 by last owner) = HPEB840G38
 
 pikn, prs  defined in  $AjB/bashrc-console
@@ -372,11 +372,20 @@ hp-setup 10.211.72.239 > Next > Add Printer
 hp-toolbox & (= HP Device Manager > HP Envy Inspire 7200 Series) > Printer Control > Set as Default
 ## secure \boot
 cp /etc/fstab $machLg/etc-fstab/qau
-## relabel BX500
+## correctly label BX500
 doas hdparm -I /dev/sda  reports  ... CT500BX500SSD1 ...
-
-sudo exfatlabel /dev/sda1 BX500
+tweaked $ABnm/Bash_start
+pkill conky  pkill dropbox  etc  still didn't allow  sudo umount /mnt/MZNLN128  so
+  sudo cp $machLg/etc-fstab/qc2 /etc/fstab; reboot  root pw  for  e2label /dev/sda1 BX500
+### fix symlinks
+as per  $ABno-set/repairBash.md
+### fix Dropbox
+turn off WiFi, renamed  $Drpbx  to  $Storage/Dropbo
+turn back on WiFi, selective sync all but  music/  other than  joy-copies/, talks/
+quit  Dropbox, emptied  $Drpbx  then moved over contents of  $Storage/Dropbo
+restarted  Dropbox
 ## waiting
+$ITccl/CP/mpv-scripts
 fdupes
 prs didyoumean
 switch pipx install'd packages to uv install'd

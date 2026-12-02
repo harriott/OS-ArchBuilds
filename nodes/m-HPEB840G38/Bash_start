@@ -19,6 +19,7 @@ export user_jo=1  # only when user  jo  is active
 export myDrA=1  # $myDrA, only when my Dropbox is active
 
 # Machine:
-export Storage=/mnt/MZNLN128  # $Storage, where I keep stuff
+# export Storage=/mnt/MZNLN128  # $Storage, where I keep stuff
+export Storage=/mnt/BX500  # $Storage, where I keep stuff
   export Enc=$Storage/encrypted  # mkdir $Enc
 

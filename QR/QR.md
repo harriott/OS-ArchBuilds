@@ -1461,8 +1461,8 @@ creates an `initramfs` (initial ramdisk environment)
 
 ## build
     $ABno/etc/doas.conf
+    r $machLg/
     r $OSAB $coAr
-    r $machLg/etc/fstab
     rsync -irtv --delete $OSAB/ ~/Play0/OSAB
     v $OSAB $coAr
 

@@ -217,7 +217,8 @@ pikn rclone
 r="$HOME/.config/rclone"; [ -d $r ] || mkdir $r
 
 #==> Thunderbird 0 install
-pikn thunderbird-i18n-en-gb
+# pikn thunderbird-i18n-en-gb
+pikn thunderbird-i18n-fr
 thunderbird &
 read -p '- first-run of  Thunderbird  to generate a dummy  Profile, not to be hereafter used'
 

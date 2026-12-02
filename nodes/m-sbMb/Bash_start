@@ -5,7 +5,7 @@
 #  machine-specific exports that could also be useful as root
 
 # symlinked in  $ABno-set/cli.sh, then
-#  for jo: sourced by  $AjB/bash_profile
+#  for jo: sourced by  $AjB/profile
 #  for root: sourced by  $ABno/root/bash_profile
 
 export CopIT='/mnt/WD20EZAZ/Cop-IT'  # $CopIT

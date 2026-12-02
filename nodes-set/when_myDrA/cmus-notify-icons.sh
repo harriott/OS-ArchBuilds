@@ -3,7 +3,7 @@
 
 # mer 01 juil 2026
 
-# sl > pw  for  bash $OSAB/bs-5-when_myDrA/as_root-cmus-notify-icons.sh
+# bash $ABno-set/when_myDrA/cmus-notify-icons.sh
 #  for  $coAr/jo/cmushnotify.sh > notify-send
 
 # #=> cmus-notify icons - IcoMoon-Free-64px 0 $ITcore
@@ -13,6 +13,6 @@
 #=> cmus-notify icons - IcoMoon-Free-64px 1 /usr/share
 ID="/usr/share/IcoMoon-Free"
 [ -d $ID ] && sudo rm -r $ID
-sudo ln -sf $ITcore/ulLinux/Arch/usr-share-IcoMoon-Free $ID
-el /usr/share/IcoMoon-Free
+sudo ln -sf $ITcore/UlLinux/Arch/usr-share-IcoMoon-Free $ID
+eza -adl /usr/share/IcoMoon-Free
 
