@@ -10,7 +10,9 @@ HP EliteBook 840 G3 barcoded PC117862 (labelled BC PNB 17 by last owner) = HPEB8
 # build
 pikn, prs  defined in  $AjB/bashrc-console
 ## parallel - KDE
+Klipper > Configurer > Configuration générale > Taille de l'historique > 2048 entrées (= the maximum)
 Konsole > Configurer > Général > Enlever la barre de titre et les bordures
+Lanceur d'application > Utilitaires > Neovide > right-click > Ajouter au favoris
 right-click on Panel > Afficher la configuration du panneau >
   Largeur > Ajuster au contenu
   Opacité > Translucide  doesn't seem to do anything in Breeze
@@ -19,8 +21,15 @@ Affichage & Écran > Lumière nocturne > Heures d'activation > Lever et coucher 
 Apparence & Style > Fond d'écran >
   Couleur > noire
   Type de fond d'écran > Couleur plein
-Applications & Fenêtres > Effets de bureau > Suivi de la souris > ( Configuration > CTRL Meta )
-Gestion de fenêtres > Effets de bureau > Suivi de la souris > ( Configuration > CTRL Meta )
+Applications & Fenêtres >
+  Applications par défaut >
+    Client de courrier électronique > (Fastmail) Thunderbird
+    Navigateur Internet > (Falkon) Firefox
+  Gestion des fenêtres > Effets de bureau > Suivi de la souris > ( Configuration > CTRL Meta )
+Entrées & Sorties > Clavier > Raccourcis > Ajouter un nouveau > Neovide > Méta+N
+Gestion de fenêtres >
+  Effets de bureau > Suivi de la souris > ( Configuration > CTRL Meta )
+  Sélecteur de tâches > Visualisation > (Grille de vignettes)
 Sécurité & Confidentialité > Verrouillage de l'écran >
   Configurer l'apparence > Apparence > Type de fond d'écran > Couleur pleine > Couleur > #000000
   Verrouiller l'écran automatiquement > Jamais
@@ -188,7 +197,21 @@ bash $ABno-set/jo-1-X11.sh  to clear symlinks
 Plasma Login Manager back to blurry flower scene
 bash bs-2-into_dscp/3-keyboard+updatedb.sh
 bash bs-4-whenWM/softwares.sh  crashed out of memory on  pikn zen-browser
-  again, system slowed during compilation of  neqo-transport
+  again, during compilation of  neqo-transport
+### Dropbox
+dropbox &  opened  Falkon  where I logged, got me  "Missing libappindicator library"
+pikn libappindicator
+sudo chown jo:jo /mnt/HX256GSSDSATA3
+### Panel
+added some defaults
+### Bash links into $Drpbx
+navigated into  $ABno-set  for  $ABno-set/repairBash.sh
+### Vims
+source $ABno-set/jo-3-encoding.sh
+### Remember Window Positions 7.0.1
+Gestion de fenêtres > Scripts pour KWin >
+  Obtenir des nouveautés... > search for rx > Remember Window Positions
+  on-ticked it, reboot
 ### waiting
 browser integration
 klassy-qt5

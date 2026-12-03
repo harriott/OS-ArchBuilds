@@ -384,6 +384,11 @@ turn off WiFi, renamed  $Drpbx  to  $Storage/Dropbo
 turn back on WiFi, selective sync all but  music/  other than  joy-copies/, talks/
 quit  Dropbox, emptied  $Drpbx  then moved over contents of  $Storage/Dropbo
 restarted  Dropbox
+## HP Envy Inspire 7220e  at  10.29.25.239  from  oppo a76
+fixed in  $Imagey/Scan.sh
+hp-setup -r > Select > Remove
+hp-setup 10.29.25.239 > Next > Add Printer
+hp-toolbox & (= HP Device Manager > HP Envy Inspire 7200 Series) > Printer Control > Set as Default
 ## waiting
 $ITccl/CP/mpv-scripts
 fdupes

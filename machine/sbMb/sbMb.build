@@ -4738,9 +4738,17 @@ fixed in  $Imagey/Scan.sh
 hp-setup -r > Select > Remove
 hp-setup 10.29.25.239 > Next > Add Printer
 hp-toolbox & (= HP Device Manager > HP Envy Inspire 7200 Series) > Printer Control > Set as Default
+## import updated GnuPG key 13F327EF
+### delete sec
+gpg -K 13F327EF
+gpg --delete-secret-key 13F327EF > y > y > really
+### delete pub
+gpg -k 13F327EF
+gpg --delete-key 13F327EF > y
+### reimport both
+in  $Enc/Secure1/GnuPG/13F327EF
+  gpg --import sbMb-qbt-private.asc
 ## waiting
-$AjB/profile-X
-gokcehan's lf
 MariaDB
 PDFsam, when it works on  java-runtime 26
 Recoll

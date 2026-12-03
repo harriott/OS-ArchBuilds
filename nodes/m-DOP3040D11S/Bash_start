@@ -1,15 +1,11 @@
 #!/bin/bash
 # vim: fdl=1 ft=sh:
 
-# $ABnm/Bash_start ($ABno-set/cli.sh) $ABno/m-DOP3040D11S/Bash_start
+# $ABnm/Bash_start (= $ABno/m-DOP3040D11S/Bash_start)
 #  machine-specific exports that could also be useful as root
-
-# for jo:
-#  symlinked in  $ABno-set/jo-0-Bash.sh
-#  sourced by  $AjB/bash_profile
-# for root:
-#  symlinked in  $ABno-set/root.sh
-#  sourced by  $ABno-root/bash_profile
+#  symlinked in $ABno-set/cli.sh, such that
+#     for jo, sourced by $AjB/profile
+#   for root, sourced by $ABno/root/bash_profile
 
 export rsnapshot=/run/media/jo/HDT721016SLA380/rsnapshot  # $rsnapshot
 export startxDelay=5

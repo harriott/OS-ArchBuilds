@@ -3,10 +3,20 @@ vim: fdl=1 ft=build:
 $OSAB/software_configs.txt
 
 KeePassXC > Affichage > Thème > Sombre
-
 # CopyQ
 cp $ABjo/wm/CopyQ/readyforPasting.ini ~/readyforPasting.ini
  for  CopyQ > F6 > Load > readyforPasting.ini  then  rm ~/readyforPasting.ini
+## fr
+CopyQ > Ctrl+P >
+  Générale > Confirmer la sortie de l'application  éteint
+  Historique > Nombre maximal > 700
+  Éléments > Texte >
+    Enregistrer et afficher le code HTML ...  éteint
+    La hauteur ... > 2
+  Raccourcis >
+    Afficher / mqsquer la fenêtre principale > Win+q (== Méta+Q)
+    Coller le presse-papiers en texte brut > Win+l (= Méta+L)
+  Apparence > Thème > nord (is very clear)
 
 ## gb
 Ctrl+p (= Preferences) >
@@ -22,23 +32,9 @@ Ctrl+p (= Preferences) >
     Maximum number of lines > 2
   Shortcuts > Show/hide > + > Win+q
   Appearance > Theme > Forest
-
-## fr
-CopyQ > Ctrl+P >
-  Générale > Confirmer la sortie de l'application  éteint
-  Historique > Nombre maximal > 700
-  Éléments > Texte >
-    Enregistrer et afficher le code HTML ...  éteint
-    La hauteur ... > 2
-  Raccourcis >
-    Afficher / mqsquer la fenêtre principale > Win+q (== Méta+Q)
-    Coller le presse-papiers en texte brut > Win+l (= Méta+L)
-  Apparence > Thème > nord (is very clear)
-
 # nomacs
 (C-S-p >) [ Advanced > Save Exif Orientation  off-ticked
   Display > Slideshow > Appear ]
-
 # XnView MP (fr) F12
 Interface > Clavier > Appui sur ESC ferme > chaque coché
 ## Général

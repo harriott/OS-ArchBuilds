@@ -280,6 +280,7 @@ turns out all the rejections are files with : in the path, which I realised was 
 apache
 EFI install
 gokcehan's lf
+gpg -K 13F327EF
 prs didyoumean
 switch pipx install'd packages to uv install'd
 # CopyQ

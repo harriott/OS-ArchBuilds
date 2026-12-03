@@ -3,11 +3,14 @@
 
 # source $ABno-set/jo-2.sh
 
-lnd () { [ -d $2 ] && rm -r $2; ln -sf $1 $2; } # symlink a directory
-set -e
+# lnd () { [ -d $2 ] && rm -r $2; ln -sf $1 $2; } # symlink a directory
+# es, lnd  defined in  $OSAB/Bash/bashrc-generic
 
 #=> ansiweather
-ln -sf $ABjo/WAN/ansiweatherrc ~/.ansiweatherrc  # e -l ~/.ansiweatherrc
+ln -sf $ABjo/WAN/ansiweatherrc ~/.ansiweatherrc
+# e -l ~/.ansiweatherrc
+es ~/.ansiweatherrc
+return
 
 #=> Chawan
 [ -d ~/.config/chawan ] || mkdir -p ~/.config/chawan
